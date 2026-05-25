@@ -1,0 +1,6 @@
+{
+  "name": "AEP to Lottie Converter & Studio",
+  "description": "An interactive Adobe After Effects (.aep / .aepx) structure inspector, timeline keyframe editor, and AI-powered Lottie animation generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
